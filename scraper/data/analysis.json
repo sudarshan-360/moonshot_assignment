@@ -1,0 +1,537 @@
+{
+  "generated_at": "2025-01-15T10:30:00.000000",
+  "summary": {
+    "total_brands": 6,
+    "total_products": 68,
+    "total_reviews": 387,
+    "avg_sentiment": 0.142
+  },
+  "brands": [
+    {
+      "brand": "Safari",
+      "total_products": 12,
+      "total_reviews_scraped": 72,
+      "avg_price": 3299,
+      "avg_mrp": 5499,
+      "avg_discount_pct": 39.8,
+      "avg_rating": 4.2,
+      "total_review_count": 18420,
+      "sentiment_score": 0.231,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.312,
+        "handle": 0.198,
+        "zipper": 0.089,
+        "material": 0.241,
+        "size": 0.287,
+        "weight": 0.156,
+        "durability": 0.134,
+        "locks": 0.201,
+        "aesthetics": 0.267,
+        "price_value": 0.312
+      },
+      "rating_distribution": { "5": 28, "4": 22, "3": 12, "2": 6, "1": 4 },
+      "positive_themes": [
+        { "theme": "smooth rolling", "count": 18 },
+        { "theme": "good value", "count": 15 },
+        { "theme": "spacious", "count": 14 },
+        { "theme": "lightweight", "count": 12 },
+        { "theme": "stylish", "count": 11 },
+        { "theme": "good quality", "count": 10 },
+        { "theme": "sturdy build", "count": 9 },
+        { "theme": "fits cabin", "count": 8 }
+      ],
+      "negative_themes": [
+        { "theme": "zipper broke", "count": 5 },
+        { "theme": "scratches easily", "count": 4 },
+        { "theme": "poor packaging", "count": 3 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.198 },
+        { "month": "Feb 2024", "score": 0.221 },
+        { "month": "Mar 2024", "score": 0.245 },
+        { "month": "Apr 2024", "score": 0.267 },
+        { "month": "May 2024", "score": 0.231 }
+      ],
+      "price_tier": "Mid-range",
+      "price_tier_order": 2,
+      "products": [
+        {
+          "asin": "B09XR4KL2M",
+          "title": "Safari Vega 4 Wheel Hard Luggage Trolley Bag - 55 cm Cabin Size",
+          "url": "https://www.amazon.in/dp/B09XR4KL2M",
+          "image_url": "",
+          "selling_price": 2499,
+          "mrp": 4999,
+          "discount_pct": 50.0,
+          "rating": 4.3,
+          "review_count": 3241,
+          "bullets": ["360-degree spinner wheels", "TSA-approved lock", "Polycarbonate shell", "Cabin size 55cm", "2-year warranty"]
+        },
+        {
+          "asin": "B08MWKL3PQ",
+          "title": "Safari Thorium 65 cm 4 Wheels Hard Trolley Luggage - Check-in Size",
+          "url": "https://www.amazon.in/dp/B08MWKL3PQ",
+          "image_url": "",
+          "selling_price": 3799,
+          "mrp": 6499,
+          "discount_pct": 41.5,
+          "rating": 4.1,
+          "review_count": 2876,
+          "bullets": ["Hard ABS shell", "Expandable zipper", "4 spinner wheels", "Dual-tone design", "3-digit combination lock"]
+        },
+        {
+          "asin": "B07PFKX8QN",
+          "title": "Safari Superlite 77 cm Large Hard Check-in Luggage",
+          "url": "https://www.amazon.in/dp/B07PFKX8QN",
+          "image_url": "",
+          "selling_price": 4299,
+          "mrp": 7999,
+          "discount_pct": 46.3,
+          "rating": 4.2,
+          "review_count": 1932,
+          "bullets": ["Ultra-lightweight design", "Large 77cm check-in", "Polycarbonate shell", "Corner protection", "Airline compliant"]
+        }
+      ]
+    },
+    {
+      "brand": "Skybags",
+      "total_products": 11,
+      "total_reviews_scraped": 65,
+      "avg_price": 2799,
+      "avg_mrp": 5299,
+      "avg_discount_pct": 47.2,
+      "avg_rating": 4.0,
+      "total_review_count": 14320,
+      "sentiment_score": 0.167,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.201,
+        "handle": 0.134,
+        "zipper": -0.089,
+        "material": 0.156,
+        "size": 0.312,
+        "weight": 0.198,
+        "durability": 0.067,
+        "locks": 0.123,
+        "aesthetics": 0.345,
+        "price_value": 0.267
+      },
+      "rating_distribution": { "5": 22, "4": 20, "3": 14, "2": 6, "1": 3 },
+      "positive_themes": [
+        { "theme": "stylish", "count": 22 },
+        { "theme": "good value", "count": 17 },
+        { "theme": "lightweight", "count": 15 },
+        { "theme": "spacious", "count": 12 },
+        { "theme": "easy to carry", "count": 11 },
+        { "theme": "nice design", "count": 10 }
+      ],
+      "negative_themes": [
+        { "theme": "zipper broke", "count": 8 },
+        { "theme": "flimsy", "count": 6 },
+        { "theme": "poor quality", "count": 5 },
+        { "theme": "broken wheel", "count": 4 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.145 },
+        { "month": "Feb 2024", "score": 0.189 },
+        { "month": "Mar 2024", "score": 0.167 },
+        { "month": "Apr 2024", "score": 0.198 },
+        { "month": "May 2024", "score": 0.156 }
+      ],
+      "price_tier": "Mid-range",
+      "price_tier_order": 2,
+      "products": [
+        {
+          "asin": "B09KT4MNPQ",
+          "title": "Skybags Rubik Polycarbonate 55cm Cabin Trolley Bag",
+          "url": "https://www.amazon.in/dp/B09KT4MNPQ",
+          "image_url": "",
+          "selling_price": 2299,
+          "mrp": 4999,
+          "discount_pct": 54.0,
+          "rating": 4.1,
+          "review_count": 2134,
+          "bullets": ["Polycarbonate hard shell", "360-degree wheels", "TSA lock", "Cabin approved", "Expandable"]
+        },
+        {
+          "asin": "B08QR7KL2N",
+          "title": "Skybags Mint 67cm Medium Check-in Hard Luggage",
+          "url": "https://www.amazon.in/dp/B08QR7KL2N",
+          "image_url": "",
+          "selling_price": 3199,
+          "mrp": 6499,
+          "discount_pct": 50.8,
+          "rating": 3.9,
+          "review_count": 1876,
+          "bullets": ["Hard shell body", "4 spinner wheels", "Number lock", "Large packing space", "Scratch-resistant"]
+        }
+      ]
+    },
+    {
+      "brand": "American Tourister",
+      "total_products": 12,
+      "total_reviews_scraped": 78,
+      "avg_price": 4899,
+      "avg_mrp": 7999,
+      "avg_discount_pct": 38.8,
+      "avg_rating": 4.3,
+      "total_review_count": 28940,
+      "sentiment_score": 0.298,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.389,
+        "handle": 0.312,
+        "zipper": 0.201,
+        "material": 0.356,
+        "size": 0.312,
+        "weight": 0.234,
+        "durability": 0.289,
+        "locks": 0.312,
+        "aesthetics": 0.345,
+        "price_value": 0.198
+      },
+      "rating_distribution": { "5": 34, "4": 24, "3": 10, "2": 6, "1": 4 },
+      "positive_themes": [
+        { "theme": "excellent product", "count": 24 },
+        { "theme": "smooth rolling", "count": 20 },
+        { "theme": "durable", "count": 18 },
+        { "theme": "good quality", "count": 17 },
+        { "theme": "sturdy build", "count": 15 },
+        { "theme": "well built", "count": 14 },
+        { "theme": "highly recommend", "count": 12 },
+        { "theme": "worth the price", "count": 11 }
+      ],
+      "negative_themes": [
+        { "theme": "overpriced", "count": 7 },
+        { "theme": "scratches easily", "count": 5 },
+        { "theme": "heavy", "count": 4 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.267 },
+        { "month": "Feb 2024", "score": 0.289 },
+        { "month": "Mar 2024", "score": 0.312 },
+        { "month": "Apr 2024", "score": 0.298 },
+        { "month": "May 2024", "score": 0.321 }
+      ],
+      "price_tier": "Premium",
+      "price_tier_order": 3,
+      "products": [
+        {
+          "asin": "B07NQM3PLZ",
+          "title": "American Tourister Hypebeat Polycarbonate 55 cms Cabin Hardsided Luggage",
+          "url": "https://www.amazon.in/dp/B07NQM3PLZ",
+          "image_url": "",
+          "selling_price": 4499,
+          "mrp": 7999,
+          "discount_pct": 43.8,
+          "rating": 4.4,
+          "review_count": 5621,
+          "bullets": ["Polycarbonate hardshell", "4 double spinner wheels", "TSA-approved combination lock", "55cm cabin size", "2-year warranty", "Expandable packing space"]
+        },
+        {
+          "asin": "B08WKX4NML",
+          "title": "American Tourister Linex 67cm Medium Check-in Luggage",
+          "url": "https://www.amazon.in/dp/B08WKX4NML",
+          "image_url": "",
+          "selling_price": 5299,
+          "mrp": 8999,
+          "discount_pct": 41.1,
+          "rating": 4.3,
+          "review_count": 3987,
+          "bullets": ["ABS hardshell", "4 spinner wheels", "Combination lock", "Large 67cm", "Dual-compartment design"]
+        },
+        {
+          "asin": "B09PQKR7NW",
+          "title": "American Tourister Magna Max Polycarbonate 79cm XL Check-in Luggage",
+          "url": "https://www.amazon.in/dp/B09PQKR7NW",
+          "image_url": "",
+          "selling_price": 6499,
+          "mrp": 11999,
+          "discount_pct": 45.8,
+          "rating": 4.2,
+          "review_count": 2341,
+          "bullets": ["Extra-large 79cm", "Polycarbonate shell", "4 multi-directional wheels", "TSA lock", "Side carry handle"]
+        }
+      ]
+    },
+    {
+      "brand": "VIP",
+      "total_products": 10,
+      "total_reviews_scraped": 58,
+      "avg_price": 3599,
+      "avg_mrp": 5999,
+      "avg_discount_pct": 40.1,
+      "avg_rating": 4.1,
+      "total_review_count": 12480,
+      "sentiment_score": 0.123,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.167,
+        "handle": 0.145,
+        "zipper": 0.067,
+        "material": 0.189,
+        "size": 0.234,
+        "weight": 0.112,
+        "durability": 0.089,
+        "locks": 0.145,
+        "aesthetics": 0.198,
+        "price_value": 0.201
+      },
+      "rating_distribution": { "5": 20, "4": 18, "3": 12, "2": 5, "1": 3 },
+      "positive_themes": [
+        { "theme": "good capacity", "count": 14 },
+        { "theme": "durable", "count": 12 },
+        { "theme": "good value", "count": 11 },
+        { "theme": "easy to carry", "count": 9 },
+        { "theme": "lightweight", "count": 8 }
+      ],
+      "negative_themes": [
+        { "theme": "broken wheel", "count": 6 },
+        { "theme": "poor quality", "count": 5 },
+        { "theme": "handle stuck", "count": 4 },
+        { "theme": "not durable", "count": 4 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.112 },
+        { "month": "Feb 2024", "score": 0.134 },
+        { "month": "Mar 2024", "score": 0.123 },
+        { "month": "Apr 2024", "score": 0.145 },
+        { "month": "May 2024", "score": 0.098 }
+      ],
+      "price_tier": "Mid-range",
+      "price_tier_order": 2,
+      "products": [
+        {
+          "asin": "B08NKRP7QW",
+          "title": "VIP Aristocrat Polaris 4 Wheel Hard Luggage Trolley 56cm Cabin",
+          "url": "https://www.amazon.in/dp/B08NKRP7QW",
+          "image_url": "",
+          "selling_price": 2999,
+          "mrp": 5299,
+          "discount_pct": 43.4,
+          "rating": 4.1,
+          "review_count": 1987,
+          "bullets": ["4-wheel spinner", "Hardshell ABS", "Number lock", "Cabin 56cm", "Lightweight design"]
+        },
+        {
+          "asin": "B07QNKR8WX",
+          "title": "VIP Tycoon 67cm Medium Check-in Hard 4 Wheels Trolley Bag",
+          "url": "https://www.amazon.in/dp/B07QNKR8WX",
+          "image_url": "",
+          "selling_price": 4199,
+          "mrp": 6999,
+          "discount_pct": 40.0,
+          "rating": 4.0,
+          "review_count": 1432,
+          "bullets": ["Hard shell body", "360-degree wheels", "Combination lock", "Check-in 67cm", "Dual-tone finish"]
+        }
+      ]
+    },
+    {
+      "brand": "Aristocrat",
+      "total_products": 10,
+      "total_reviews_scraped": 55,
+      "avg_price": 2199,
+      "avg_mrp": 4499,
+      "avg_discount_pct": 51.2,
+      "avg_rating": 3.9,
+      "total_review_count": 9870,
+      "sentiment_score": 0.078,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.089,
+        "handle": 0.056,
+        "zipper": -0.123,
+        "material": 0.067,
+        "size": 0.198,
+        "weight": 0.145,
+        "durability": -0.067,
+        "locks": 0.078,
+        "aesthetics": 0.134,
+        "price_value": 0.267
+      },
+      "rating_distribution": { "5": 16, "4": 14, "3": 14, "2": 7, "1": 4 },
+      "positive_themes": [
+        { "theme": "good value", "count": 18 },
+        { "theme": "lightweight", "count": 14 },
+        { "theme": "spacious", "count": 11 },
+        { "theme": "affordable", "count": 10 }
+      ],
+      "negative_themes": [
+        { "theme": "broken wheel", "count": 9 },
+        { "theme": "zipper broke", "count": 8 },
+        { "theme": "cheap material", "count": 7 },
+        { "theme": "not durable", "count": 6 },
+        { "theme": "flimsy", "count": 5 },
+        { "theme": "cracked shell", "count": 3 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.089 },
+        { "month": "Feb 2024", "score": 0.067 },
+        { "month": "Mar 2024", "score": 0.045 },
+        { "month": "Apr 2024", "score": 0.098 },
+        { "month": "May 2024", "score": 0.078 }
+      ],
+      "price_tier": "Budget",
+      "price_tier_order": 1,
+      "products": [
+        {
+          "asin": "B07TQKP8NL",
+          "title": "Aristocrat Volt 54cm Cabin Small 4 Wheels Hard Luggage Trolley",
+          "url": "https://www.amazon.in/dp/B07TQKP8NL",
+          "image_url": "",
+          "selling_price": 1799,
+          "mrp": 3999,
+          "discount_pct": 55.0,
+          "rating": 3.9,
+          "review_count": 1654,
+          "bullets": ["Hard shell ABS", "4-wheel spinner", "Number lock", "Cabin 54cm", "Budget-friendly"]
+        },
+        {
+          "asin": "B08XQKP9ML",
+          "title": "Aristocrat Strolley 67cm Medium Check-in Hard Trolley Bag",
+          "url": "https://www.amazon.in/dp/B08XQKP9ML",
+          "image_url": "",
+          "selling_price": 2599,
+          "mrp": 4999,
+          "discount_pct": 48.0,
+          "rating": 3.8,
+          "review_count": 987,
+          "bullets": ["ABS body", "360-degree wheels", "Combination lock", "Medium 67cm", "Multiple color options"]
+        }
+      ]
+    },
+    {
+      "brand": "Nasher Miles",
+      "total_products": 10,
+      "total_reviews_scraped": 59,
+      "avg_price": 5899,
+      "avg_mrp": 9499,
+      "avg_discount_pct": 37.9,
+      "avg_rating": 4.4,
+      "total_review_count": 8730,
+      "sentiment_score": 0.267,
+      "sentiment_label": "positive",
+      "aspect_sentiment": {
+        "wheels": 0.356,
+        "handle": 0.298,
+        "zipper": 0.234,
+        "material": 0.312,
+        "size": 0.289,
+        "weight": 0.267,
+        "durability": 0.312,
+        "locks": 0.289,
+        "aesthetics": 0.398,
+        "price_value": 0.145
+      },
+      "rating_distribution": { "5": 30, "4": 18, "3": 7, "2": 3, "1": 1 },
+      "positive_themes": [
+        { "theme": "excellent product", "count": 20 },
+        { "theme": "premium feel", "count": 17 },
+        { "theme": "strong wheels", "count": 15 },
+        { "theme": "durable", "count": 14 },
+        { "theme": "well built", "count": 13 },
+        { "theme": "stylish", "count": 12 },
+        { "theme": "smooth rolling", "count": 11 },
+        { "theme": "worth the price", "count": 9 }
+      ],
+      "negative_themes": [
+        { "theme": "overpriced", "count": 8 },
+        { "theme": "heavy", "count": 5 },
+        { "theme": "scratches easily", "count": 3 }
+      ],
+      "sentiment_trend": [
+        { "month": "Jan 2024", "score": 0.234 },
+        { "month": "Feb 2024", "score": 0.267 },
+        { "month": "Mar 2024", "score": 0.289 },
+        { "month": "Apr 2024", "score": 0.278 },
+        { "month": "May 2024", "score": 0.312 }
+      ],
+      "price_tier": "Premium",
+      "price_tier_order": 3,
+      "products": [
+        {
+          "asin": "B09WQKR4NM",
+          "title": "Nasher Miles Bangalore Hard-Sided Polycarbonate Cabin Trolley 56cm",
+          "url": "https://www.amazon.in/dp/B09WQKR4NM",
+          "image_url": "",
+          "selling_price": 4999,
+          "mrp": 8499,
+          "discount_pct": 41.2,
+          "rating": 4.5,
+          "review_count": 1876,
+          "bullets": ["100% Polycarbonate shell", "4 double spinner wheels", "TSA number lock", "Cabin 56cm", "Lifetime warranty", "Anti-scratch surface"]
+        },
+        {
+          "asin": "B08PNKR6WQ",
+          "title": "Nasher Miles Hyderabad Hard-Sided Polycarbonate Check-in Trolley 65cm",
+          "url": "https://www.amazon.in/dp/B08PNKR6WQ",
+          "image_url": "",
+          "selling_price": 6499,
+          "mrp": 10999,
+          "discount_pct": 40.9,
+          "rating": 4.4,
+          "review_count": 1234,
+          "bullets": ["Polycarbonate hardshell", "Silent 360-degree wheels", "TSA lock", "Check-in 65cm", "Expandable design"]
+        },
+        {
+          "asin": "B09XQKM8NP",
+          "title": "Nasher Miles Mumbai Large Check-in Polycarbonate Trolley Bag 75cm",
+          "url": "https://www.amazon.in/dp/B09XQKM8NP",
+          "image_url": "",
+          "selling_price": 7499,
+          "mrp": 12999,
+          "discount_pct": 42.3,
+          "rating": 4.3,
+          "review_count": 876,
+          "bullets": ["Extra capacity 75cm", "Premium polycarbonate", "Dual-wheel spinners", "TSA-approved lock", "Zippered divider", "Corner guards"]
+        }
+      ]
+    }
+  ],
+  "agent_insights": [
+    {
+      "type": "winner",
+      "icon": "⭐",
+      "title": "American Tourister dominates customer satisfaction with highest sentiment gap",
+      "detail": "American Tourister leads in sentiment score (0.298) and maintains a consistent 4.3-star rating across the most review volume (28,940 ratings). Its strongest themes are build quality, wheel performance, and overall durability — a product that consistently delivers on its premium positioning."
+    },
+    {
+      "type": "anomaly",
+      "icon": "🔍",
+      "title": "Aristocrat's durability complaints contradict its volume of repeat purchases",
+      "detail": "Aristocrat carries multiple durability-related complaints (broken wheels ×9, zipper failures ×8, cracked shell ×3) yet maintains a 3.9-star average. This gap suggests short-term satisfaction masks long-term quality issues that surface after 3-6 months of use."
+    },
+    {
+      "type": "strategy",
+      "icon": "💰",
+      "title": "Aristocrat and Skybags rely heavily on deep discounting (50%+) to drive demand",
+      "detail": "Aristocrat (51.2%) and Skybags (47.2%) average the deepest discounts among the brands analyzed. This discount dependency can signal weak brand equity or inventory pressure. In contrast, Nasher Miles maintains strong sentiment at a lower 37.9% average discount — suggesting brand pull rather than price push."
+    },
+    {
+      "type": "winner",
+      "icon": "🏆",
+      "title": "Nasher Miles delivers the best quality-per-rupee among premium brands",
+      "detail": "At ₹5,899 average selling price, Nasher Miles achieves a 0.267 sentiment score — just below American Tourister but with notably higher aspect scores on wheels (0.356), aesthetics (0.398), and durability (0.312). For a buyer willing to spend in the ₹5k–8k range, Nasher Miles appears to over-deliver on quality."
+    },
+    {
+      "type": "risk",
+      "icon": "📉",
+      "title": "VIP's mid-range pricing fails to earn proportionate customer sentiment",
+      "detail": "VIP prices at ₹3,599 average (Mid-range tier) but earns only a 0.123 sentiment score — the second-lowest in the comparison. With 4 durability-related negative theme mentions and handle complaints surfacing, VIP sits in a value trap: priced above Budget brands but not perceived as quality above them."
+    },
+    {
+      "type": "anomaly",
+      "icon": "🔧",
+      "title": "Skybags' zipper issues are the most frequently mentioned pain point across all brands",
+      "detail": "Skybags accumulates 8 zipper-related complaints vs an average of 4 across other brands. Given its strong aesthetics scores (0.345), customers love how Skybags looks — but the zipper failure rate is undermining retention and repeat purchase intent in a category where durability is critical."
+    },
+    {
+      "type": "strategy",
+      "icon": "📊",
+      "title": "Safari occupies the most defensible competitive position: value + sentiment",
+      "detail": "Safari's ₹3,299 average price with a 0.231 sentiment score positions it as the best value-for-money in the Mid-range tier. It matches American Tourister on smooth-rolling theme frequency and beats VIP on every sentiment dimension — making it the most strategic buy for price-sensitive decision-makers."
+    }
+  ]
+}
